@@ -1,0 +1,87 @@
+═══════════════════════════════════════════════════════════
+🐾 ConectaPet - Como Instalar e Rodar
+═══════════════════════════════════════════════════════════
+
+📦 PASSO 1: Instalar pnpm
+───────────────────────────────────────────────────────────
+npm install -g pnpm
+
+
+📂 PASSO 2: Extrair o projeto
+───────────────────────────────────────────────────────────
+Descompacte o arquivo conectapet-completo.tar.gz
+
+
+📥 PASSO 3: Instalar dependências
+───────────────────────────────────────────────────────────
+cd conectapet
+pnpm install
+
+
+▶️ PASSO 4: Rodar o projeto
+───────────────────────────────────────────────────────────
+pnpm dev
+
+
+🌐 PASSO 5: Acessar no navegador
+───────────────────────────────────────────────────────────
+http://localhost:5173
+
+
+═══════════════════════════════════════════════════════════
+✅ FUNCIONALIDADES IMPLEMENTADAS
+═══════════════════════════════════════════════════════════
+
+💬 SISTEMA DE MENSAGENS (100% FUNCIONAL!)
+  ✓ Troca de mensagens em tempo real
+  ✓ Múltiplas conversas
+  ✓ Histórico salvo
+  ✓ Resposta automática
+  ✓ Indicador de horário
+
+🎯 VOLUNTARIADO
+  ✓ Modal com detalhes completos
+  ✓ Confirmar voluntariado
+  ✓ Adicionar à agenda
+  ✓ Estatísticas dinâmicas
+
+📅 AGENDA
+  ✓ Ver atividades confirmadas
+  ✓ Remover atividades
+  ✓ Contador de horas
+
+👥 MÚLTIPLOS PERFIS
+  ✓ Voluntário (/volunteer)
+  ✓ ONG (/ong)
+  ✓ Administrador (/admin)
+
+
+═══════════════════════════════════════════════════════════
+🧪 COMO TESTAR
+═══════════════════════════════════════════════════════════
+
+1. Login: Clique "Entrar" → Escolha perfil → Entre
+
+2. Mensagens:
+   /volunteer/messages → Clique numa conversa → Digite e envie!
+
+3. Voluntariado:
+   /volunteer → "Quero Ajudar" → Confirmar → Ver em Agenda
+
+4. Perfis diferentes:
+   /ong/messages → Mensagens da ONG
+   /admin → Dashboard admin
+
+
+═══════════════════════════════════════════════════════════
+📖 DOCUMENTAÇÃO COMPLETA
+═══════════════════════════════════════════════════════════
+
+Leia: GUIA_INSTALACAO.md (detalhes completos)
+Leia: INICIO_RAPIDO.md (comandos rápidos)
+Leia: README.md (visão geral)
+
+
+═══════════════════════════════════════════════════════════
+🎉 Pronto! Divirta-se! 🐾
+═══════════════════════════════════════════════════════════

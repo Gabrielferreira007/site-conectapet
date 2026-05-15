@@ -1,0 +1,114 @@
+# 📋 Lista Completa de Arquivos do Projeto ConectaPet
+
+## Arquivos de Configuração (Raiz)
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── PROJETO_CONECTAPET.md (documentação)
+└── INSTALACAO_RAPIDA.sh (script de instalação)
+
+## Estrutura src/
+
+### src/app/
+├── App.tsx (componente principal)
+└── routes.tsx (configuração de rotas)
+
+### src/app/components/ (Componentes Reutilizáveis)
+├── Badge.tsx
+├── Button.tsx
+├── Card.tsx
+├── Input.tsx
+├── Navbar.tsx
+└── OrganicBlob.tsx
+
+### src/app/layouts/ (Layouts para Rotas Aninhadas)
+├── AdminLayout.tsx
+├── ONGLayout.tsx
+└── VolunteerLayout.tsx
+
+### src/app/pages/ (Páginas)
+
+#### Públicas
+├── LandingPage.tsx
+├── Login.tsx
+├── Signup.tsx
+└── NotFound.tsx
+
+#### Voluntário
+├── VolunteerDashboard.tsx
+├── VolunteerProfile.tsx
+├── VolunteerSearch.tsx
+├── VolunteerMessages.tsx
+└── VolunteerCalendar.tsx
+
+#### ONG
+├── ONGDashboard.tsx
+├── ONGProfile.tsx
+├── ONGCreateNeed.tsx
+├── ONGSearchVolunteers.tsx
+└── ONGMessages.tsx
+
+#### Administrador
+├── AdminDashboard.tsx
+├── AdminUsers.tsx
+├── AdminValidation.tsx
+└── AdminReports.tsx
+
+### src/styles/
+├── theme.css (tema rosa/magenta)
+├── fonts.css (importação de fontes)
+├── globals.css (estilos globais)
+└── index.css (entry point CSS)
+
+---
+
+## 📦 Total de Arquivos Principais: ~35 arquivos
+
+## 🎨 Paleta de Cores
+
+- Primary: #ec4899 (rosa/magenta)
+- Secondary: #fce7f3 (rosa claro)
+- Background: #ffffff (branco)
+- Foreground: #1f2937 (cinza escuro)
+- Accent: #fdf2f8 (rosa muito claro)
+
+## 🚀 Tecnologias
+
+- React 18.3.1
+- TypeScript
+- Vite 6.3.5
+- React Router 7.13.0
+- Tailwind CSS 4.1.12
+- Lucide React (ícones)
+- Recharts (gráficos)
+
+## 📱 Páginas por Tipo de Usuário
+
+### Visitante (não autenticado)
+- Landing Page (/)
+- Login (/login)
+- Cadastro (/signup)
+
+### Voluntário (5 páginas)
+- Dashboard (/volunteer)
+- Perfil (/volunteer/profile)
+- Buscar Oportunidades (/volunteer/search)
+- Mensagens (/volunteer/messages)
+- Agenda (/volunteer/calendar)
+
+### ONG (5 páginas)
+- Dashboard (/ong)
+- Perfil (/ong/profile)
+- Criar Necessidade (/ong/create-need)
+- Buscar Voluntários (/ong/search-volunteers)
+- Mensagens (/ong/messages)
+
+### Administrador (4 páginas)
+- Dashboard (/admin)
+- Gerenciar Usuários (/admin/users)
+- Validar ONGs (/admin/validation)
+- Relatórios (/admin/reports)
+
+---
+
+Total: **18 páginas** + 6 componentes reutilizáveis + 3 layouts
